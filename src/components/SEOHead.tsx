@@ -35,7 +35,7 @@ export function SEOHead({
     descTag.setAttribute('content', metaDesc);
 
     // 3. Set Canonical Link
-    const baseUrl = 'https://golden-hair-wig-studio.pages.dev';
+    const baseUrl = 'https://goldenhairwigstudio.com';
     const canonicalUrl = `${baseUrl}${canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`}`;
     let canonicalTag = document.querySelector('link[rel="canonical"]');
     if (!canonicalTag) {

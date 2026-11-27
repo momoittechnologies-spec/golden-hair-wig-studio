@@ -43,6 +43,8 @@ export const BUSINESS_INFO = {
   shortName: "Golden Hair Studio",
   tagline: "Personalized Non-Surgical Hair Replacement",
   experienceTagline: "Natural-Looking Hair Replacement, Designed for Your Confidence",
+  domain: "goldenhairwigstudio.com",
+  websiteUrl: "https://goldenhairwigstudio.com",
   proprietor: "Mr. Swarup",
   primaryPhone: "+91 8617264887",
   secondaryPhone: "+91 8609256195",

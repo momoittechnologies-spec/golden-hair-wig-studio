@@ -2,43 +2,43 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Core Site Pages -->
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/</loc>
+    <loc>https://goldenhairwigstudio.com/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services</loc>
+    <loc>https://goldenhairwigstudio.com/services</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/locations</loc>
+    <loc>https://goldenhairwigstudio.com/locations</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/gallery</loc>
+    <loc>https://goldenhairwigstudio.com/gallery</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/about</loc>
+    <loc>https://goldenhairwigstudio.com/about</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/guides</loc>
+    <loc>https://goldenhairwigstudio.com/guides</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/contact</loc>
+    <loc>https://goldenhairwigstudio.com/contact</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -46,25 +46,25 @@
 
   <!-- Dedicated Location Hubs -->
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/locations/kadapa</loc>
+    <loc>https://goldenhairwigstudio.com/locations/kadapa</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/locations/proddatur</loc>
+    <loc>https://goldenhairwigstudio.com/locations/proddatur</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/locations/madanapalle</loc>
+    <loc>https://goldenhairwigstudio.com/locations/madanapalle</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/locations/nandyal</loc>
+    <loc>https://goldenhairwigstudio.com/locations/nandyal</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -72,49 +72,49 @@
 
   <!-- Dedicated Service Detail Pages -->
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/non-surgical-hair-replacement</loc>
+    <loc>https://goldenhairwigstudio.com/services/non-surgical-hair-replacement</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/mens-hair-systems</loc>
+    <loc>https://goldenhairwigstudio.com/services/mens-hair-systems</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/hair-patch</loc>
+    <loc>https://goldenhairwigstudio.com/services/hair-patch</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/hair-bonding</loc>
+    <loc>https://goldenhairwigstudio.com/services/hair-bonding</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/hair-clipping</loc>
+    <loc>https://goldenhairwigstudio.com/services/hair-clipping</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/hair-system-maintenance</loc>
+    <loc>https://goldenhairwigstudio.com/services/hair-system-maintenance</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/hair-wigs</loc>
+    <loc>https://goldenhairwigstudio.com/services/hair-wigs</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/services/ladies-extensions</loc>
+    <loc>https://goldenhairwigstudio.com/services/ladies-extensions</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -122,13 +122,13 @@
 
   <!-- Legal & Trust Policies -->
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/privacy-policy</loc>
+    <loc>https://goldenhairwigstudio.com/privacy-policy</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://golden-hair-wig-studio.pages.dev/terms</loc>
+    <loc>https://goldenhairwigstudio.com/terms</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

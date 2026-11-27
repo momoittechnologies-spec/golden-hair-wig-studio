@@ -33,7 +33,7 @@ export const LocationDetailPage: React.FC<LocationDetailPageProps> = ({ onOpenBo
           "@type": "HairSalon",
           "name": `Golden Hair Wig Studio - ${branch.name}`,
           "telephone": branch.phones[0],
-          "url": `https://golden-hair-wig-studio.pages.dev/locations/${branch.slug}`,
+          "url": `https://goldenhairwigstudio.com/locations/${branch.slug}`,
           "address": {
             "@type": "PostalAddress",
             "streetAddress": branch.address,
